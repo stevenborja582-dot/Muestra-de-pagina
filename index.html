@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="es-SV">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NovaWeb — Soluciones digitales para un mejor futuro</title>
+<meta name="description" content="NovaWeb diseña y desarrolla sitios web para comunidades, cantones y empresas de El Salvador. Cotice su proyecto y llévelo a internet." />
+<meta name="theme-color" content="#0a1626" />
+<link rel="canonical" href="https://novaweb.com/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d7a53f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 2.5c2.6 1.7 4.2 4.6 4.2 8.4 0 2.6-.8 4.9-2.1 6.7l-2.1 2.4-2.1-2.4c-1.3-1.8-2.1-4.1-2.1-6.7 0-3.8 1.6-6.7 4.2-8.4Z'/%3E%3Ccircle cx='12' cy='10.4' r='1.7'/%3E%3C/svg%3E" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="NovaWeb" />
+<meta property="og:title" content="NovaWeb — Soluciones digitales para un mejor futuro" />
+<meta property="og:description" content="Diseñamos y desarrollamos sitios web para comunidades, cantones y empresas de El Salvador que todavía no existen en internet." />
+<meta property="og:url" content="https://novaweb.com/" />
+<meta property="og:locale" content="es_SV" />
+<meta property="og:image" content="https://novaweb.com/og-imagen.jpg" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="NovaWeb — Soluciones digitales para un mejor futuro" />
+<meta name="twitter:description" content="Diseñamos y desarrollamos sitios web para comunidades, cantones y empresas de El Salvador." />
+<meta name="twitter:image" content="https://novaweb.com/og-imagen.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/estilos.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "NovaWeb",
+  "description": "Soluciones digitales para comunidades, cantones y empresas de El Salvador.",
+  "image": "https://novaweb.com/og-imagen.jpg",
+  "email": "info@novaweb.com",
+  "telephone": "+503-6000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Calle Principal #123",
+    "addressLocality": "San Salvador",
+    "addressCountry": "SV"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "07:00",
+    "closes": "20:00"
+  },
+  "areaServed": "El Salvador",
+  "url": "https://novaweb.com/"
+}
+</script>
+</head>
+<body>
+<a class="enlace-salto" href="#contenido-principal">Ir al contenido principal</a>
+
+<header class="cabecera" id="cabecera">
+  <div class="cabecera__contenedor contenedor">
+    <a href="#hero" class="marca" aria-label="NovaWeb, inicio">
+      <svg class="marca__icono" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 2.5c2.6 1.7 4.2 4.6 4.2 8.4 0 2.6-.8 4.9-2.1 6.7l-2.1 2.4-2.1-2.4c-1.3-1.8-2.1-4.1-2.1-6.7 0-3.8 1.6-6.7 4.2-8.4Z" />
+        <circle cx="12" cy="10.4" r="1.7" />
+        <path d="M8.3 15.8 5 17.6l1.1-3.7" />
+        <path d="M15.7 15.8 19 17.6l-1.1-3.7" />
+        <path d="M10.3 19.6 12 22l1.7-2.4" />
+      </svg>
+      <span class="marca__texto">Nova<span class="marca__senal">Web</span></span>
+    </a>
+
+    <nav class="navegacion" id="navegacion" aria-label="Navegación principal">
+      <ul class="navegacion__lista">
+        <li><a href="#servicios" class="navegacion__enlace">Servicios</a></li>
+        <li><a href="#acerca-de" class="navegacion__enlace">Acerca de</a></li>
+        <li><a href="#portafolio" class="navegacion__enlace">Portafolio</a></li>
+        <li><a href="#territorio" class="navegacion__enlace">Territorio</a></li>
+        <li><a href="#equipo" class="navegacion__enlace">Equipo</a></li>
+        <li><a href="#contacto" class="navegacion__enlace">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="cabecera__acciones">
+      <a href="#contacto" class="boton boton--primario boton--cabecera">Cotizar proyecto</a>
+      <button type="button" class="menu-alterna" id="menuAlterna" aria-expanded="false" aria-controls="menuMovil" aria-label="Abrir menú de navegación">
+        <span class="menu-alterna__barra" aria-hidden="true"></span>
+        <span class="menu-alterna__barra" aria-hidden="true"></span>
+        <span class="menu-alterna__barra" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="menu-movil" id="menuMovil">
+    <div class="menu-movil__interior">
+      <ul class="menu-movil__lista">
+        <li><a href="#servicios" class="menu-movil__enlace">Servicios</a></li>
+        <li><a href="#acerca-de" class="menu-movil__enlace">Acerca de</a></li>
+        <li><a href="#portafolio" class="menu-movil__enlace">Portafolio</a></li>
+        <li><a href="#territorio" class="menu-movil__enlace">Territorio</a></li>
+        <li><a href="#equipo" class="menu-movil__enlace">Equipo</a></li>
+        <li><a href="#contacto" class="menu-movil__enlace">Contacto</a></li>
+      </ul>
+      <a href="#contacto" class="boton boton--primario boton--ancho">Cotizar proyecto</a>
+    </div>
+  </div>
+</header>
+
+<main id="contenido-principal">
+
+  <section id="hero" class="hero" aria-labelledby="hero-titulo">
+    <canvas id="constelacion" class="hero__lienzo" aria-hidden="true"></canvas>
+    <div class="hero__velo" aria-hidden="true"></div>
+
+    <div class="hero__contenido contenedor">
+      <p class="eyebrow">San Salvador · El Salvador</p>
+      <h1 id="hero-titulo" class="hero__titulo">
+        Conectamos a<br />
+        El Salvador,<br />
+        <span class="texto-oro">cantón por cantón</span>
+      </h1>
+      <p class="hero__bajada">
+        Diseñamos y desarrollamos sitios para comunidades, cantones y empresas
+        que todavía no existen en internet. Sin letra pequeña.
+      </p>
+      <div class="hero__acciones">
+        <a href="#contacto" class="boton boton--primario boton--grande">Empezar mi proyecto</a>
+        <a href="#portafolio" class="boton boton--fantasma boton--grande">Ver trabajos</a>
+      </div>
+
+      <dl class="hero__datos">
+        <div class="hero__dato">
+          <dt class="hero__dato-etiqueta">Proyectos entregados</dt>
+          <dd class="hero__dato-valor">48</dd>
+        </div>
+        <div class="hero__dato">
+          <dt class="hero__dato-etiqueta">Cantones con presencia</dt>
+          <dd class="hero__dato-valor">14</dd>
+        </div>
+        <div class="hero__dato">
+          <dt class="hero__dato-etiqueta">Disponibilidad</dt>
+          <dd class="hero__dato-valor">99.9%</dd>
+        </div>
+        <div class="hero__dato">
+          <dt class="hero__dato-etiqueta">Respuesta a soporte</dt>
+          <dd class="hero__dato-valor">&lt;24h</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <div class="franja" role="note" aria-label="Público al que servimos">
+    <div class="franja__pista">
+      <span class="franja__grupo">
+        <span class="franja__item">A quién servimos</span>
+        <span class="franja__separador" aria-hidden="true">◆</span>
+        <span class="franja__item">Comunidades</span>
+        <span class="franja__separador" aria-hidden="true">◆</span>
+        <span class="franja__item">Cantones</span>
+        <span class="franja__separador" aria-hidden="true">◆</span>
+        <span class="franja__item">Empresas</span>
+        <span class="franja__separador" aria-hidden="true">◆</span>
+        <span class="franja__item">Emprendedores</span>
+        <span class="franja__separador" aria-hidden="true">◆</span>
+        <span class="franja__item">Instituciones locales</span>
+      </span>
+    </div>
+  </div>
+
+  <section id="servicios" class="seccion" aria-labelledby="servicios-titulo">
+    <div class="contenedor">
+      <p class="eyebrow eyebrow--central" data-revelar>Lo que hacemos</p>
+      <h2 id="servicios-titulo" class="seccion__titulo seccion__titulo--central" data-revelar>Cuatro servicios, un solo responsable</h2>
+
+      <div class="rejilla-servicios">
+        <article class="tarjeta-servicio" data-revelar>
+          <div class="tarjeta-servicio__icono" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16.5V21h4.5L19.8 8.7a1.8 1.8 0 0 0 0-2.5l-2-2a1.8 1.8 0 0 0-2.5 0L3 16.5Z" /><path d="M13.5 5.5 18.5 10.5" /></svg>
+          </div>
+          <h3 class="tarjeta-servicio__titulo">Diseño Web</h3>
+          <p class="tarjeta-servicio__descripcion">Un sitio que se ve profesional desde el primer clic, hecho para que sus visitantes encuentren lo que buscan.</p>
+          <ul class="tarjeta-servicio__pildoras" aria-label="Incluye">
+            <li class="pildora">Interfaz a medida</li>
+            <li class="pildora">Adaptado a celular</li>
+            <li class="pildora">Marca visual</li>
+          </ul>
+        </article>
+
+        <article class="tarjeta-servicio" data-revelar>
+          <div class="tarjeta-servicio__icono" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8.5 8-4 4 4 4" /><path d="m15.5 8 4 4-4 4" /><path d="m13.5 6-3 12" /></svg>
+          </div>
+          <h3 class="tarjeta-servicio__titulo">Desarrollo Web</h3>
+          <p class="tarjeta-servicio__descripcion">Construimos la parte técnica para que su sitio funcione rápido, seguro y sin errores todos los días.</p>
+          <ul class="tarjeta-servicio__pildoras" aria-label="Incluye">
+            <li class="pildora">Código a medida</li>
+            <li class="pildora">Formularios propios</li>
+            <li class="pildora">Integraciones</li>
+          </ul>
+        </article>
+
+        <article class="tarjeta-servicio" data-revelar>
+          <div class="tarjeta-servicio__icono" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a3 3 0 0 1-4 4L4.5 16.5a1.8 1.8 0 0 0 2.5 2.5L13.2 12l.5.5a3 3 0 0 0 4-4l-2 2-1.5-1.5 2-2Z" /></svg>
+          </div>
+          <h3 class="tarjeta-servicio__titulo">Mantenimiento</h3>
+          <p class="tarjeta-servicio__descripcion">Revisamos y actualizamos su sitio para que siga funcionando bien, mes tras mes, sin sorpresas.</p>
+          <ul class="tarjeta-servicio__pildoras" aria-label="Incluye">
+            <li class="pildora">Actualizaciones</li>
+            <li class="pildora">Copias de respaldo</li>
+            <li class="pildora">Soporte directo</li>
+          </ul>
+        </article>
+
+        <article class="tarjeta-servicio" data-revelar>
+          <div class="tarjeta-servicio__icono" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="6" rx="1.4" /><rect x="4" y="14" width="16" height="6" rx="1.4" /><path d="M7.5 7h.01M7.5 17h.01" /></svg>
+          </div>
+          <h3 class="tarjeta-servicio__titulo">Hosting y Dominio</h3>
+          <p class="tarjeta-servicio__descripcion">Nos encargamos de que su sitio esté siempre disponible, sin que usted tenga que entender de servidores.</p>
+          <ul class="tarjeta-servicio__pildoras" aria-label="Incluye">
+            <li class="pildora">Dominio propio</li>
+            <li class="pildora">Certificado SSL</li>
+            <li class="pildora">Monitoreo 24/7</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="acerca-de" class="seccion seccion--clara" aria-labelledby="acerca-titulo">
+    <div class="contenedor">
+      <p class="eyebrow eyebrow--central eyebrow--sobre-claro" data-revelar>Quiénes somos</p>
+      <h2 id="acerca-titulo" class="seccion__titulo seccion__titulo--central seccion__titulo--sobre-claro" data-revelar>Acerca de NovaWeb</h2>
+
+      <div class="rejilla-acerca">
+        <article class="tarjeta-clara" data-revelar>
+          <p class="tarjeta-clara__etiqueta">Misión</p>
+          <p class="tarjeta-clara__texto">Brindar soluciones digitales innovadoras y de calidad que impulsen el crecimiento de personas, comunidades y empresas, a través de tecnología moderna y un servicio confiable.</p>
+        </article>
+
+        <article class="tarjeta-clara" data-revelar>
+          <p class="tarjeta-clara__etiqueta">Visión</p>
+          <p class="tarjeta-clara__texto">Ser líderes en el desarrollo de soluciones web, reconocidos por nuestra innovación, compromiso y aporte al desarrollo digital de las comunidades y empresas.</p>
+        </article>
+
+        <article class="tarjeta-clara" data-revelar>
+          <p class="tarjeta-clara__etiqueta">Valores</p>
+          <ul class="tarjeta-clara__lista">
+            <li>Honestidad en el precio</li>
+            <li>Claridad en el plazo</li>
+            <li>Respeto por el trabajo del cliente</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="portafolio" class="seccion" aria-labelledby="portafolio-titulo">
+    <div class="contenedor">
+      <p class="eyebrow eyebrow--central" data-revelar>Trabajos recientes</p>
+      <h2 id="portafolio-titulo" class="seccion__titulo seccion__titulo--central" data-revelar>Portafolio</h2>
+
+      <div class="rejilla-portafolio">
+        <article class="tarjeta-proyecto" data-revelar>
+          <div class="tarjeta-proyecto__lienzo" aria-hidden="true">
+            <span class="tarjeta-proyecto__cifra">01</span>
+          </div>
+          <p class="tarjeta-proyecto__meta">Comercio local · 2025</p>
+          <h3 class="tarjeta-proyecto__titulo">Panadería Doña Blanca</h3>
+          <p class="tarjeta-proyecto__resultado">Los pedidos por WhatsApp subieron 40% en dos meses.</p>
+        </article>
+
+        <article class="tarjeta-proyecto" data-revelar>
+          <div class="tarjeta-proyecto__lienzo" aria-hidden="true">
+            <span class="tarjeta-proyecto__cifra">02</span>
+          </div>
+          <p class="tarjeta-proyecto__meta">Asociación comunitaria · 2025</p>
+          <h3 class="tarjeta-proyecto__titulo">ADESCO Cantón El Jícaro</h3>
+          <p class="tarjeta-proyecto__resultado">La comunidad publica convocatorias sin depender de papel.</p>
+        </article>
+
+        <article class="tarjeta-proyecto" data-revelar>
+          <div class="tarjeta-proyecto__lienzo" aria-hidden="true">
+            <span class="tarjeta-proyecto__cifra">03</span>
+          </div>
+          <p class="tarjeta-proyecto__meta">Empresa de servicios · 2024</p>
+          <h3 class="tarjeta-proyecto__titulo">Ferretería San Miguel</h3>
+          <p class="tarjeta-proyecto__resultado">El catálogo en línea redujo a la mitad las llamadas por precio.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="territorio" class="seccion seccion--territorio" aria-labelledby="territorio-titulo">
+    <div class="contenedor">
+      <p class="eyebrow eyebrow--central" data-revelar>Lo que nadie más atiende junto</p>
+      <h2 id="territorio-titulo" class="seccion__titulo seccion__titulo--central" data-revelar>Territorio</h2>
+      <p class="seccion__bajada seccion__bajada--central" data-revelar>Tres públicos, tres realidades distintas. Diseñamos cada sitio para cómo vive y decide cada uno.</p>
+
+      <div class="paneles-territorio">
+        <article class="panel-territorio" data-revelar aria-labelledby="territorio-comunidades">
+          <div class="panel-territorio__rotulo">
+            <p class="eyebrow">01</p>
+            <h3 id="territorio-comunidades" class="panel-territorio__titulo">Comunidades</h3>
+          </div>
+          <div class="panel-territorio__cuerpo">
+            <p class="panel-territorio__texto">Un espacio digital para que la comunidad se organice y se dé a conocer, sin depender de una sola persona para publicar.</p>
+            <ul class="panel-territorio__lista">
+              <li>Información comunitaria siempre visible</li>
+              <li>Calendario de actividades</li>
+              <li>Alianzas y convocatorias</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="panel-territorio" data-revelar aria-labelledby="territorio-cantones">
+          <div class="panel-territorio__rotulo">
+            <p class="eyebrow">02</p>
+            <h3 id="territorio-cantones" class="panel-territorio__titulo">Cantones</h3>
+          </div>
+          <div class="panel-territorio__cuerpo">
+            <p class="panel-territorio__texto">Una ficha digital del cantón que reúne lo que antes solo se sabía de boca en boca.</p>
+            <ul class="panel-territorio__lista">
+              <li>Ficha del cantón con datos clave</li>
+              <li>Noticias locales</li>
+              <li>Servicios cercanos</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="panel-territorio" data-revelar aria-labelledby="territorio-empresas">
+          <div class="panel-territorio__rotulo">
+            <p class="eyebrow">03</p>
+            <h3 id="territorio-empresas" class="panel-territorio__titulo">Empresas</h3>
+          </div>
+          <div class="panel-territorio__cuerpo">
+            <p class="panel-territorio__texto">Presencia seria para empresas que quieren venderle también a quien las busca en línea.</p>
+            <ul class="panel-territorio__lista">
+              <li>Directorio de empresas</li>
+              <li>Servicios empresariales</li>
+              <li>Alianzas comerciales</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="proceso" class="seccion seccion--clara" aria-labelledby="proceso-titulo">
+    <div class="contenedor">
+      <p class="eyebrow eyebrow--central eyebrow--sobre-claro" data-revelar>Cómo trabajamos</p>
+      <h2 id="proceso-titulo" class="seccion__titulo seccion__titulo--central seccion__titulo--sobre-claro" data-revelar>Proceso</h2>
+
+      <ol class="rejilla-proceso">
+        <li class="paso-proceso" data-revelar>
+          <p class="paso-proceso__numero">01</p>
+          <h3 class="paso-proceso__titulo">Conversamos</h3>
+          <p class="paso-proceso__texto">Escuchamos qué necesita su comunidad, cantón o negocio, sin tecnicismos.</p>
+        </li>
+        <li class="paso-proceso" data-revelar>
+          <p class="paso-proceso__numero">02</p>
+          <h3 class="paso-proceso__titulo">Diseñamos</h3>
+          <p class="paso-proceso__texto">Le mostramos cómo se verá su sitio antes de programar una sola línea.</p>
+        </li>
+        <li class="paso-proceso" data-revelar>
+          <p class="paso-proceso__numero">03</p>
+          <h3 class="paso-proceso__titulo">Publicamos</h3>
+          <p class="paso-proceso__texto">Su sitio queda en línea, con dominio propio y listo para recibir visitas.</p>
+        </li>
+        <li class="paso-proceso" data-revelar>
+          <p class="paso-proceso__numero">04</p>
+          <h3 class="paso-proceso__titulo">Acompañamos</h3>
+          <p class="paso-proceso__texto">Seguimos disponibles para actualizar, corregir y responder dudas.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="equipo" class="seccion" aria-labelledby="equipo-titulo">
+    <div class="contenedor">
+      <p class="eyebrow eyebrow--central" data-revelar>Las personas detrás</p>
+      <h2 id="equipo-titulo" class="seccion__titulo seccion__titulo--central" data-revelar>Equipo</h2>
+
+      <div class="rejilla-equipo">
+        <article class="tarjeta-persona" data-revelar>
+          <div class="tarjeta-persona__avatar" aria-hidden="true">DM</div>
+          <h3 class="tarjeta-persona__nombre">Deysi Martínez</h3>
+          <p class="tarjeta-persona__rol">Dirección de proyecto</p>
+        </article>
+        <article class="tarjeta-persona" data-revelar>
+          <div class="tarjeta-persona__avatar" aria-hidden="true">CP</div>
+          <h3 class="tarjeta-persona__nombre">Carlos Peña</h3>
+          <p class="tarjeta-persona__rol">Diseño web</p>
+        </article>
+        <article class="tarjeta-persona" data-revelar>
+          <div class="tarjeta-persona__avatar" aria-hidden="true">AR</div>
+          <h3 class="tarjeta-persona__nombre">Ana Rivas</h3>
+          <p class="tarjeta-persona__rol">Desarrollo</p>
+        </article>
+        <article class="tarjeta-persona" data-revelar>
+          <div class="tarjeta-persona__avatar" aria-hidden="true">JA</div>
+          <h3 class="tarjeta-persona__nombre">Josué Alas</h3>
+          <p class="tarjeta-persona__rol">Soporte y hosting</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="seccion seccion--contacto" aria-labelledby="contacto-titulo">
+    <div class="contenedor">
+      <p class="eyebrow" data-revelar>Hablemos de su proyecto</p>
+      <h2 id="contacto-titulo" class="seccion__titulo" data-revelar>Solicite su cotización</h2>
+      <p class="seccion__bajada" data-revelar>Cuéntenos qué necesita y le respondemos en menos de 24 horas.</p>
+
+      <div class="rejilla-contacto">
+        <div class="contacto-info" data-revelar>
+          <ul class="contacto-info__lista">
+            <li class="contacto-info__fila">
+              <span class="contacto-info__icono" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg>
+              </span>
+              <span class="contacto-info__texto">
+                <span class="contacto-info__etiqueta">Correo</span>
+                <a href="mailto:info@novaweb.com" class="contacto-info__valor">info@novaweb.com</a>
+              </span>
+            </li>
+            <li class="contacto-info__fila">
+              <span class="contacto-info__icono" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3Z" /></svg>
+              </span>
+              <span class="contacto-info__texto">
+                <span class="contacto-info__etiqueta">Teléfono</span>
+                <a href="tel:+50360000000" class="contacto-info__valor">+503 6000 0000</a>
+              </span>
+            </li>
+            <li class="contacto-info__fila">
+              <span class="contacto-info__icono" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.6 7-11.5A7 7 0 0 0 5 9.5C5 14.4 12 21 12 21Z" /><circle cx="12" cy="9.5" r="2.2" /></svg>
+              </span>
+              <span class="contacto-info__texto">
+                <span class="contacto-info__etiqueta">Ubicación</span>
+                <span class="contacto-info__valor">Calle Principal #123, San Salvador, El Salvador</span>
+              </span>
+            </li>
+            <li class="contacto-info__fila">
+              <span class="contacto-info__icono" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></svg>
+              </span>
+              <span class="contacto-info__texto">
+                <span class="contacto-info__etiqueta">Horarios</span>
+                <span class="contacto-info__valor">Lunes a viernes, 7:00 a.m. – 8:00 p.m.</span>
+              </span>
+            </li>
+          </ul>
+
+          <div class="contacto-info__redes">
+            <a href="#" class="boton-red" aria-label="NovaWeb en Facebook (enlace de muestra)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 21v-7h2.3l.4-3H14.5V9.2c0-.9.3-1.5 1.6-1.5h1.3V5c-.2 0-1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H9.7v3H12v7Z" /></svg>
+            </a>
+            <a href="#" class="boton-red" aria-label="NovaWeb en Instagram (enlace de muestra)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" /><circle cx="12" cy="12" r="3.8" /><path d="M16.8 7.2h.01" /></svg>
+            </a>
+            <a href="#" class="boton-red" aria-label="NovaWeb en WhatsApp (enlace de muestra)">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18.5 4.7 21l2.6-1.2A8.5 8.5 0 1 0 4.5 12a8.4 8.4 0 0 0 1.1 4.2Z" /><path d="M9 10.2c0 3 2.8 5.6 5.7 5.6.9 0 1-.6.9-1.1-.1-.5-.6-1.6-1-1.7-.4-.1-.6.3-.9.6-.3.3-.6.3-1 .1-1-.5-1.9-1.4-2.4-2.4-.2-.4-.2-.7.1-1 .3-.3.6-.5.6-.9 0-.4-1-1.7-1.4-1.7-.4 0-.6.1-.6.5Z" /></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="tarjeta-formulario" data-revelar>
+          <form id="formularioContacto" class="formulario" novalidate>
+            <div class="formulario__campo">
+              <label for="campoNombre" class="formulario__etiqueta">Nombre</label>
+              <input type="text" id="campoNombre" name="nombre" class="formulario__control" autocomplete="name" required minlength="2" aria-describedby="errorNombre" />
+              <p class="formulario__error" id="errorNombre" role="alert"></p>
+            </div>
+
+            <div class="formulario__campo">
+              <label for="campoCorreo" class="formulario__etiqueta">Correo</label>
+              <input type="email" id="campoCorreo" name="correo" class="formulario__control" autocomplete="email" required aria-describedby="errorCorreo" />
+              <p class="formulario__error" id="errorCorreo" role="alert"></p>
+            </div>
+
+            <div class="formulario__campo">
+              <label for="campoTelefono" class="formulario__etiqueta">Teléfono <span class="formulario__opcional">(opcional)</span></label>
+              <input type="tel" id="campoTelefono" name="telefono" class="formulario__control" autocomplete="tel" placeholder="7000 0000" aria-describedby="errorTelefono" />
+              <p class="formulario__error" id="errorTelefono" role="alert"></p>
+            </div>
+
+            <div class="formulario__campo">
+              <label for="campoNecesidad" class="formulario__etiqueta">¿Qué necesita?</label>
+              <select id="campoNecesidad" name="necesidad" class="formulario__control formulario__control--select" required aria-describedby="errorNecesidad">
+                <option value="" selected disabled>Seleccione una opción</option>
+                <option value="diseno">Diseño web</option>
+                <option value="desarrollo">Desarrollo web</option>
+                <option value="mantenimiento">Mantenimiento</option>
+                <option value="hosting">Hosting y dominio</option>
+                <option value="otro">Otro</option>
+              </select>
+              <p class="formulario__error" id="errorNecesidad" role="alert"></p>
+            </div>
+
+            <div class="formulario__campo formulario__campo--completo">
+              <label for="campoProyecto" class="formulario__etiqueta">Cuéntenos del proyecto</label>
+              <textarea id="campoProyecto" name="proyecto" class="formulario__control formulario__control--area" rows="4" required minlength="10" aria-describedby="errorProyecto"></textarea>
+              <p class="formulario__error" id="errorProyecto" role="alert"></p>
+            </div>
+
+            <button type="submit" class="boton boton--primario boton--ancho formulario__enviar">
+              <span class="formulario__enviar-texto">Enviar solicitud</span>
+              <span class="formulario__espinner" aria-hidden="true"></span>
+            </button>
+
+            <p class="formulario__mensaje-exito" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie" id="pie">
+  <div class="contenedor">
+    <div class="pie__rejilla">
+      <div class="pie__columna">
+        <a href="#hero" class="marca marca--pie" aria-label="NovaWeb, inicio">
+          <svg class="marca__icono" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2.5c2.6 1.7 4.2 4.6 4.2 8.4 0 2.6-.8 4.9-2.1 6.7l-2.1 2.4-2.1-2.4c-1.3-1.8-2.1-4.1-2.1-6.7 0-3.8 1.6-6.7 4.2-8.4Z" />
+            <circle cx="12" cy="10.4" r="1.7" />
+          </svg>
+          <span class="marca__texto">Nova<span class="marca__senal">Web</span></span>
+        </a>
+        <p class="pie__lema">Soluciones digitales para un mejor futuro.</p>
+      </div>
+
+      <nav class="pie__columna" aria-labelledby="pie-servicios">
+        <p class="pie__titulo" id="pie-servicios">Servicios</p>
+        <ul class="pie__lista">
+          <li><a href="#servicios" class="pie__enlace">Diseño Web</a></li>
+          <li><a href="#servicios" class="pie__enlace">Desarrollo Web</a></li>
+          <li><a href="#servicios" class="pie__enlace">Mantenimiento</a></li>
+          <li><a href="#servicios" class="pie__enlace">Hosting y Dominio</a></li>
+        </ul>
+      </nav>
+
+      <nav class="pie__columna" aria-labelledby="pie-novaweb">
+        <p class="pie__titulo" id="pie-novaweb">NovaWeb</p>
+        <ul class="pie__lista">
+          <li><a href="#acerca-de" class="pie__enlace">Acerca de</a></li>
+          <li><a href="#portafolio" class="pie__enlace">Portafolio</a></li>
+          <li><a href="#equipo" class="pie__enlace">Equipo</a></li>
+          <li><a href="#contacto" class="pie__enlace">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <nav class="pie__columna" aria-labelledby="pie-territorio">
+        <p class="pie__titulo" id="pie-territorio">Territorio</p>
+        <ul class="pie__lista">
+          <li><a href="#territorio" class="pie__enlace">Comunidades</a></li>
+          <li><a href="#territorio" class="pie__enlace">Cantones</a></li>
+          <li><a href="#territorio" class="pie__enlace">Empresas</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="pie__barra">
+      <p class="pie__derechos">© <span id="anioActual">2026</span> NovaWeb. Todos los derechos reservados.</p>
+      <p class="pie__contacto-mono">info@novaweb.com · +503 6000 0000 · San Salvador, El Salvador</p>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="js/principal.js"></script>
+</body>
+</html>
